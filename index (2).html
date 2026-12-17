@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10111a">
+  <meta name="description" content="UTRIX AI — Think Beyond Limits.">
+  <title>UTRIX AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-row">
+        <div class="brand-mark">U</div>
+        <div class="brand-name">UTRIX<span>AI</span></div>
+        <button class="icon-btn close-sidebar" id="closeSidebar" aria-label="Close sidebar">×</button>
+      </div>
+      <button class="new-chat-btn" id="newChat"><span>＋</span> New chat</button>
+      <div class="sidebar-label">YOUR SPACE</div>
+      <div class="search-wrap"><span>⌕</span><input id="searchChats" type="search" placeholder="Search chats"></div>
+      <div class="history-list" id="historyList"></div>
+      <div class="sidebar-bottom">
+        <button class="side-link" id="themeToggle"><span>◐</span><span>Toggle appearance</span></button>
+        <button class="side-link" id="clearAll"><span>⌫</span><span>Clear all chats</span></button>
+        <div class="profile">
+          <div class="avatar">U</div>
+          <div><strong>UTRIX</strong><small>Personal AI workspace</small></div>
+          <span class="status-dot"></span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="openSidebar" aria-label="Open sidebar">☰</button>
+        <div class="topbar-title">UTRIX <span>AI</span></div>
+        <div class="topbar-right"><span class="model-pill"><i></i> OpenRouter · Auto</span></div>
+      </header>
+
+      <section class="chat-scroll" id="chatScroll">
+        <div class="welcome" id="welcome">
+          <div class="welcome-orb"><span>✦</span></div>
+          <p class="eyebrow">YOUR AI, YOUR IDEAS</p>
+          <h1>Think beyond<br><span>the ordinary.</span></h1>
+          <p class="welcome-copy">Ask questions, explore ideas, write, learn and create with UTRIX AI.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult concept in simple terms, with an example."><b>✧</b><span><strong>Learn something</strong><small>Explain a complex topic simply</small></span><em>↗</em></button>
+            <button class="suggestion" data-prompt="Help me brainstorm creative and practical ideas for a project."><b>✎</b><span><strong>Explore ideas</strong><small>Brainstorm something new</small></span><em>↗</em></button>
+            <button class="suggestion" data-prompt="Help me write a clear, polished piece of content."><b>⌁</b><span><strong>Write with me</strong><small>Turn thoughts into words</small></span><em>↗</em></button>
+            <button class="suggestion" data-prompt="Help me understand and debug this code step by step."><b>⌘</b><span><strong>Build something</strong><small>Understand code and technology</small></span><em>↗</em></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-area">
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" placeholder="Message UTRIX..." aria-label="Message UTRIX"></textarea>
+          <div class="composer-bottom">
+            <span class="composer-hint">AI can make mistakes. Verify important information.</span>
+            <button class="send-btn" id="sendBtn" type="submit" aria-label="Send message">↑</button>
+          </div>
+        </form>
+        <p class="footer-note">UTRIX AI <span>•</span> Built for curiosity</p>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
